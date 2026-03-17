@@ -1,0 +1,7 @@
+{
+  "name": "SENTINEL-X : Predictive Soldier Health & Battlefield Risk Intelligence",
+  "description": "A high-fidelity tactical command center for real-time monitoring of soldier health and environmental threats via simulated radio network data, featuring AI-driven anomaly detection and tactical insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
